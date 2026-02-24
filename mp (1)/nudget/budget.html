@@ -1,0 +1,38 @@
+<!-- budget.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Analysis - Smart Online Self-Billing System</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Budget Analysis</h1>
+        <input type="number" id="monthlyBudget" placeholder="Set Monthly Budget">
+        <button onclick="setBudget()">Save Budget</button>
+        <p>Total Spending This Month: ₹<span id="totalSpending">0</span></p>
+        <p>Remaining Budget: ₹<span id="remaining">0</span></p>
+        <div class="progress-container">
+    <div id="progressBar" class="progress-bar"></div>
+</div>
+
+<p id="percentageUsed"></p>
+
+        <p id="warning" style="color: #FF4C4C;"></p>
+        <canvas id="pieChart"></canvas>
+        <canvas id="barChart"></canvas>
+        <canvas id="lineChart"></canvas>
+        <div id="insights"></div>
+        <button onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+    </div>
+    <script src="auth.js"></script>
+<script src="budget.js"></script>
+</body>
+</html>

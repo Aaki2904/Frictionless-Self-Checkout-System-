@@ -1,0 +1,39 @@
+<!-- dashboard.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Smart Online Self-Billing System</title>
+    <link rel="stylesheet" href="styles.css">
+   <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+</head>
+<body>
+    <div class="container">
+        <h1>Select Store to Continue</h1>
+        <div class="store-grid">
+            <button class="store-btn" onclick="goToStore('ZUDIO')">ZUDIO</button>
+            <button class="store-btn" onclick="goToStore('H&M')">H&M</button>
+            <button class="store-btn" onclick="goToStore('ZARA')">ZARA</button>
+            <button class="store-btn" onclick="goToStore('Reliance Trends')">Reliance Trends</button>
+            <button class="store-btn" onclick="goToStore('Pantaloons')">Pantaloons</button>
+            <button class="store-btn" onclick="goToStore('MAX')">MAX</button>
+            <button class="store-btn" onclick="goToStore('Westside')">Westside</button>
+            <button class="store-btn" onclick="goToStore('Lifestyle')">Lifestyle</button>
+            <button class="store-btn" onclick="goToStore('UNIQLO')">UNIQLO</button>
+            <button class="store-btn" onclick="goToStore('Decathlon')">Decathlon</button>
+        </div>
+        <div class="nav-buttons">
+            <button onclick="window.location.href='billhistory.html'">Bill History</button>
+            <button onclick="window.location.href='budget.html'">Budget Analysis</button>
+            <button onclick="window.location.href='ai.html'">AI Shopping Assistant</button>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </div>
+    <script src="dashboard.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

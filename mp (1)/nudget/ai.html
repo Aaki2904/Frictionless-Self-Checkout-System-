@@ -1,0 +1,27 @@
+<!-- ai.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Shopping Assistant - Smart Online Self-Billing System</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+</head>
+<body>
+    <div class="container">
+        <h1>AI Shopping Assistant</h1>
+        <input type="text" id="query" placeholder="I want a shirt under ₹800">
+        <button onclick="getRecommendations()">Ask AI</button>
+        <div id="recommendations"></div>
+        <button onclick="window.location.href='dashboard.html'">Back to Dashboard</button>
+    </div>
+    <script src="auth.js"></script>
+<script src="store.js"></script>   <!-- important -->
+<script src="ai.js"></script>
+
+</body>
+</html>
